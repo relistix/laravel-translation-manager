@@ -1,0 +1,9 @@
+/vendor/
+/.idea/
+/.vscode/
+/.phpunit.cache/
+/build/
+composer.lock
+phpunit.xml.cache
+.DS_Store
+Thumbs.db
